@@ -13,7 +13,12 @@
     "@emotion/styled": "^11.13.5",
     "@mui/icons-material": "^6.1.8",
     "@mui/material": "^6.1.8",
-    "strata.client.react": "snapshot-1.0.0"
+    "strata.client.react": "snapshot-1.0.0",
+    "react": "^18.3.1",
+    "react-router-dom": "^5.3.4",
+    "strata.foundation.core": "release-1.0.0",
+    "@types/react": "^18.3.1",
+    "react-dom": "^18.3.1"
   },
   "resolutions": {
     "react": "18.3.1",

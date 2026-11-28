@@ -790,10 +790,12 @@ class CustomerPresenterTest
 
 - Java 11 or higher
 - Node.js 16 or higher
-- Yarn package manager
+- Yarn 4.19.0 (committed under `.yarn/releases` and selected by `yarnPath` in `.yarnrc.yml`; a global Yarn 1 or Corepack hands off to it)
 - Gradle 7.0 or higher
 
 ### Build Commands
+
+The TypeScript build uses Yarn 4 with Plug'n'Play. Each component is its own Yarn project: the root scripts create its `yarn.lock` and install it before running its scripts, and `build-init` refreshes the `strata.*` dist-tags with `yarn up -R "strata.*"`, which never rewrites `package.json`. Components publish with `npm pack` and `npm publish` to Yarn's registry (`npmRegistryServer` in `~/.yarnrc.yml`; set it with `yarn config set -H npmRegistryServer https://registry.npmjs.org/`). Never use `yarn add`, `yarn upgrade` or plain `yarn up` on `strata.*` packages: they replace the dist-tags with version numbers.
 
 ```bash
 # Build all components (also publishes npm snapshots, dist-tag snapshot-X.Y.0)
