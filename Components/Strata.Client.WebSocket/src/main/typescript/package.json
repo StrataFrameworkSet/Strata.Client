@@ -9,7 +9,8 @@
     "increment-patch": "npm version patch"
   },
   "dependencies": {
-    "rxjs": "^7.8.1"
+    "rxjs": "^7.8.1",
+    "strata.foundation.core": "release-1.0.0"
   },
   "resolutions": {
     "csstype": "3.1.2"

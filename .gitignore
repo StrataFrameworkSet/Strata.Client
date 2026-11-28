@@ -87,3 +87,13 @@ APP_LOG_DIR_IS_UNDEFINED/
 .merge_file*
 **/*.tgz
 node_modules/
+yarn.lock
+/node_modules/**
+**/node_modules/**
+.pnp.*
+**/.yarn/*
+!/.yarn/releases
+!/.yarn/patches
+!/.yarn/plugins
+!/yarn.lock
+/.yarn-global/
